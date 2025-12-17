@@ -1,7 +1,6 @@
 import { IResolvers } from "@graphql-tools/utils";
 import { buyRopita, createUser, validateUser } from "../collections/userClothingStore";
 import { signToken } from "../auth";
-//import { ClothingUser } from "../types";
 import { getDB } from "../db/mongo";
 import { ObjectId } from "mongodb";
 import { URLSearchParams } from "node:url";
